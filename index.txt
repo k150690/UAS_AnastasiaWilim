@@ -1,0 +1,14 @@
+Link GitHub : https://github.com/k150690/UAS_AnastasiaWilim.git
+
+tagline: Creating digital solutions through clean code and efficient design.
+
+about me : Hello, I'm [Your Nickname]. I am a [Enter Your Semester, e.g., Sixth] semester student at Night Raven College, majoring in [Your Major, e.g., Software Engineering / Computer Science].
+I have a strong interest in Full-Stack Development, particularly in building responsive user interfaces (UI) and user experience (UX)-oriented applications. I believe that the best technology is simple, intuitive, and capable of providing real added value. I am always committed to learning the latest technologies and applying best practices in every line of code.
+
+my project:
+Project 1 : Inventory Data Management Application    Development of a web-based CRUD (Create, Read, Update, Delete) system to track assets. This project focuses on MySQL database integration and basic data input security.
+Project 2 : Static E-Commerce Landing Page    Design and implementation of an online store interface (frontend). The main focus is on mobile-first design using HTML5 and CSS Grid/Flexbox to ensure compatibility across different screen sizes.
+Project 3 : Interactive Educational Website    Creating a mini-website for an educational campaign on [Topic, e.g., Basic Cybersecurity]. Implementing form validation and simple animations using Vanilla JavaScript.
+
+contact me : Interested in discussing job opportunities, project collaboration offers, or simply exchanging ideas about the latest technology trends?
+Feel free to leave your message using the form below. I will respond as soon as possible. Thank you.
